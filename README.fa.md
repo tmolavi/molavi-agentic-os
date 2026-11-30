@@ -6,10 +6,17 @@
 
 [![PyPI Version](https://img.shields.io/pypi/v/molavi-agentic-os.svg?color=blue&style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/molavi-agentic-os/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![OpenSpec SDD](https://img.shields.io/badge/توسعه%20مبتنی%20بر%20مشخصات-OpenSpec%202.2-blueviolet?style=for-the-badge)](SDD-GUIDE.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Runtime%20Deps-Zero%20(Stdlib)-success?style=for-the-badge)](pyproject.toml)
 [![Bot-Ready Score](https://img.shields.io/badge/Bot--Ready-100%2F100-purple?style=for-the-badge)](https://github.com/tmolavi/molavi-agentic-os)
 [![Marginal Cost](https://img.shields.io/badge/Cost-%240.00%20(Free--First)-brightgreen?style=for-the-badge)](MODEL-REQUIREMENTS.md)
+
+<p align="center">
+  <a href="SDD-GUIDE.md"><b>راهنمای SDD</b></a> •
+  <a href="OPENSPEC-GUIDE.md"><b>راهنمای جامع OpenSpec</b></a> •
+  <a href="ARCHITECTURE.md"><b>معماری سیستم</b></a>
+</p>
 
 **معماری و توسعه توسط [تقی مولوی (Taghi Molavi)](https://molavi.pro)** · *معمار سیستم‌های هوش مصنوعی و پژوهشگر دیده‌پذیری مدل‌های مولد*  
 *یاد بگیر، یاد بده و اثری ماندگار خلق کن — Learn. Share. Create a lasting impact.*

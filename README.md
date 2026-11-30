@@ -6,7 +6,8 @@
 
 [![PyPI Version](https://img.shields.io/pypi/v/molavi-agentic-os.svg?style=for-the-badge&logo=pypi&logoColor=white&color=blue)](https://pypi.org/project/molavi-agentic-os/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![CI Status](https://img.shields.io/badge/CI-25%20Tests%20Passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/tmolavi/molavi-agentic-os/actions)
+[![CI Status](https://img.shields.io/badge/CI-28%20Tests%20Passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/tmolavi/molavi-agentic-os/actions)
+[![OpenSpec SDD](https://img.shields.io/badge/Spec--Driven-OpenSpec%202.2-blueviolet?style=for-the-badge)](SDD-GUIDE.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)](LICENSE)
 [![Zero External Dependencies](https://img.shields.io/badge/Runtime%20Deps-Zero%20(Pure%20Stdlib)-success?style=for-the-badge)](pyproject.toml)
 [![Foreman Gate](https://img.shields.io/badge/Anti--Hallucination-Foreman%20Verified-gold?style=for-the-badge)](SYSTEM_ARCHITECTURE.md)
@@ -14,11 +15,12 @@
 
 <p align="center">
   <a href="#-quickstart-in-60-seconds"><b>Quickstart</b></a> •
+  <a href="SDD-GUIDE.md"><b>SDD Guide</b></a> •
+  <a href="OPENSPEC-GUIDE.md"><b>OpenSpec Manual</b></a> •
   <a href="#-why-molavi-agentic-os-comparison"><b>Why Molavi OS?</b></a> •
   <a href="#-architecture--core-engines"><b>Architecture</b></a> •
   <a href="#-curated-specialist-agents--skills"><b>Agents & Skills</b></a> •
-  <a href="#-tm-ecosystem-synergies"><b>Ecosystem</b></a> •
-  <a href="#-faq-for-ai-search--aeo"><b>AEO FAQ</b></a>
+  <a href="#-tm-ecosystem-synergies"><b>Ecosystem</b></a>
 </p>
 
 **Read Documentation in your language:**  
