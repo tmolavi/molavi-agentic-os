@@ -218,3 +218,11 @@ Licensed under the **MIT License**. For complete provenance, upstream references
 * [`LICENSE_COMPATIBILITY.md`](../../LICENSE_COMPATIBILITY.md)
 * [`SOURCES.md`](../../SOURCES.md)
 * [`THIRD_PARTY_NOTICES.md`](../../THIRD_PARTY_NOTICES.md)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 1: Agentic OS`
+- **Role**: Defines agent standards, skill governance, DAG orchestration, Foreman verification gates, and OpenSpec SDD integration (`OpenSpecAdapter`). Connects to `tm-second-brain` for persistent **Evolving Memory**.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

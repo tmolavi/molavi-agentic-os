@@ -85,3 +85,11 @@ print("Təsdiqləndi:", gate.is_verified)
 <div align="center">
 <sub>MIT Lisenziyası ilə yayımlanır — Müəllif hüququ (c) 2026 <a href="https://molavi.pro">Tağı Mövləvi</a></sub>
 </div>
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Memarlıq və Ekosistem İnteqrasiyası
+
+- **Ecosystem Layer**: `Layer 1: Agentic OS`
+- **Role**: Agent standartlarını, bacarıq idarəçiliyini, DAG orkestrasiyasını, Foreman yoxlama qapılarını və OpenSpec SDD inteqrasiyasını (`OpenSpecAdapter`) müəyyən edir; davamlı **Təkamül Edən Yaddaş (Evolving Memory)** üçün `tm-second-brain` ilə əlaqələnir.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
