@@ -33,10 +33,11 @@ def test_openspec_adapter_on_live_repo():
     repo_root = Path(__file__).resolve().parents[1]
     adapter = OpenSpecAdapter(root_dir=repo_root)
 
-    changes = adapter.list_changes()
+    changes = adapter.list_changes(include_archived=True)
     assert "sdd-openspec-orchestration" in changes
 
     change = adapter.get_change("sdd-openspec-orchestration")
+    assert change["archived"] is True
     assert change["has_proposal"] is True
     assert change["has_design"] is True
     assert change["has_tasks"] is True
