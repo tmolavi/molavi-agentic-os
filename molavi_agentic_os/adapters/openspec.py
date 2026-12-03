@@ -45,25 +45,63 @@ class OpenSpecAdapter(PlatformAdapter):
                 return parent
         return None
 
-    def list_changes(self, root_dir: Optional[str | Path] = None) -> List[str]:
-        """List active changes in the OpenSpec project."""
+    @staticmethod
+    def _strip_archive_prefix(dir_name: str) -> str:
+        """Strip YYYY-MM-DD- prefix from archived OpenSpec change directories."""
+        return re.sub(r"^\d{4}-\d{2}-\d{2}-", "", dir_name)
+
+    def _resolve_change_dir(
+        self, change_name: str, base: Path
+    ) -> tuple[Optional[Path], bool]:
+        """Resolve an active or archived OpenSpec change directory."""
+        changes_dir = base / "openspec" / "changes"
+        active_dir = changes_dir / change_name
+        if active_dir.is_dir():
+            return active_dir, False
+
+        archive_dir = changes_dir / "archive"
+        if archive_dir.is_dir():
+            direct_archived = archive_dir / change_name
+            if direct_archived.is_dir():
+                return direct_archived, True
+            for d in sorted(archive_dir.iterdir()):
+                if d.is_dir() and not d.name.startswith("."):
+                    if self._strip_archive_prefix(d.name) == change_name:
+                        return d, True
+        return None, False
+
+    def list_changes(
+        self, root_dir: Optional[str | Path] = None, include_archived: bool = False
+    ) -> List[str]:
+        """List active (and optionally archived) changes in the OpenSpec project."""
         base = Path(root_dir) if root_dir else (self.find_openspec_root() or self.root_dir)
         changes_dir = base / "openspec" / "changes"
         if not changes_dir.is_dir():
             return []
-        return [
+        changes = [
             d.name
             for d in sorted(changes_dir.iterdir())
             if d.is_dir() and d.name != "archive" and not d.name.startswith(".")
         ]
+        if include_archived:
+            archive_dir = changes_dir / "archive"
+            if archive_dir.is_dir():
+                for d in sorted(archive_dir.iterdir()):
+                    if d.is_dir() and not d.name.startswith("."):
+                        name = self._strip_archive_prefix(d.name)
+                        if name not in changes:
+                            changes.append(name)
+        return changes
 
     def get_change(self, change_name: str, root_dir: Optional[str | Path] = None) -> Dict[str, Any]:
         """Retrieve full details, artifacts, and task statuses for an OpenSpec change."""
         base = Path(root_dir) if root_dir else (self.find_openspec_root() or self.root_dir)
-        change_dir = base / "openspec" / "changes" / change_name
+        change_dir, is_archived = self._resolve_change_dir(change_name, base)
 
-        if not change_dir.is_dir():
-            raise FileNotFoundError(f"OpenSpec change not found: {change_dir}")
+        if change_dir is None:
+            raise FileNotFoundError(
+                f"OpenSpec change not found: {base / 'openspec' / 'changes' / change_name}"
+            )
 
         proposal_file = change_dir / "proposal.md"
         design_file = change_dir / "design.md"
@@ -92,6 +130,7 @@ class OpenSpecAdapter(PlatformAdapter):
         return {
             "name": change_name,
             "path": str(change_dir),
+            "archived": is_archived,
             "has_proposal": proposal_file.is_file(),
             "has_design": design_file.is_file(),
             "has_tasks": tasks_file.is_file(),
