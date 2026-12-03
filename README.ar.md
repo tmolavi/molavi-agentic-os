@@ -281,3 +281,11 @@ molavi-agentic-os install --platform claude-code --agent project-manager
 متوافق بنسبة 100% مع معيار حوكمة المصادر المفتوحة في وثيقة [`TM-OPEN-SOURCE-STANDARD.md`](TM-OPEN-SOURCE-STANDARD.md).
 
 </div>
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## البنية المعمارية والتكامل في المنظومة
+
+- **Ecosystem Layer**: `Layer 1: Agentic OS`
+- **Role**: يحدّد معايير الوكلاء، حوكمة المهارات، تنسيق DAG، بوابات التحقق Foreman، وتكامل OpenSpec SDD (`OpenSpecAdapter`)، ويرتبط بـ `tm-second-brain` لتوفير **الذاكرة المتطورة (Evolving Memory)**.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

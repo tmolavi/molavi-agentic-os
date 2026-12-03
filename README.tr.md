@@ -277,3 +277,11 @@ Ajanın "görev bitti" beyanını dikkate almaz. Fiziksel dosya yolları, HTTP d
 
 **MIT Lisansı** altında yayımlanmıştır. Telif hakkı (c) 2026 **Taghi Molavi**.  
 [`TM-OPEN-SOURCE-STANDARD.md`](TM-OPEN-SOURCE-STANDARD.md) standartlarına %100 uygundur.
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Mimari ve Ekosistem Entegrasyonu
+
+- **Ecosystem Layer**: `Layer 1: Agentic OS`
+- **Role**: Ajan standartlarını, beceri yönetişimini, DAG orkestrasyonunu, Foreman doğrulama kapılarını ve OpenSpec SDD entegrasyonunu (`OpenSpecAdapter`) tanımlar; kalıcı **Evrimleşen Bellek (Evolving Memory)** için `tm-second-brain` ile bağlanır.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
