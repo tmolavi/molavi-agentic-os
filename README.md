@@ -2,6 +2,8 @@
 
 # TM Molavi Agentic OS
 
+**[English](README.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md) | [العربية](README.ar.md)**
+
 ### An Open-Source, Modular Operating Ecosystem for Autonomous AI Agents, Skills, Multi-Agent Teams, Persistent Memory & MCP Tools
 
 [![PyPI Version](https://img.shields.io/pypi/v/molavi-agentic-os.svg?style=for-the-badge&logo=pypi&logoColor=white&color=blue)](https://pypi.org/project/molavi-agentic-os/)
@@ -260,3 +262,14 @@ We welcome contributions from engineers, researchers, and creators worldwide:
 - **Role**: Defines agent standards, skill governance, DAG orchestration, Foreman verification gates, and OpenSpec SDD integration (`OpenSpecAdapter`). Connects to `tm-second-brain` for persistent **Evolving Memory**.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## AI Models, APIs & Integrations
+
+This repository follows the provider-agnostic architecture defined in [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md). You can configure OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, Cerebras, Mistral, OpenRouter, or local Ollama via environment variables without modifying core logic, and deterministic features run with zero paid API keys.
+
+## Related Research & Articles
+
+- **[What Is TM-Agentic-Forge? Provider-Independent Agent Engineering](https://molavi.pro/notes/tm-agentic-forge-ecosystem)**
+- **[Simplify Your Business Processes Before Automating](https://molavi.pro/notes/simplify-before-you-automate)**

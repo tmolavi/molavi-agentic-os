@@ -278,3 +278,14 @@ Yönləndirici ilkin olaraq yerli Ollama modellərini və ya pulsuz yüksəksür
 - **Role**: Agent standartlarını, bacarıq idarəçiliyini, DAG orkestrasiyasını, Foreman yoxlama qapılarını və OpenSpec SDD inteqrasiyasını (`OpenSpecAdapter`) müəyyən edir; davamlı **Təkamül Edən Yaddaş (Evolving Memory)** üçün `tm-second-brain` ilə əlaqələnir.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## Süni İntellekt Modelləri, API-lər və İnteqrasiyalar
+
+Bu repozitoriya [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) sənədindəki provayderdən asılı olmayan standartı izləyir. OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, OpenRouter və ya lokal Ollama mühit dəyişənləri ilə tənzimlənə bilər; deterministik funksiyalar ödənişli API açarı olmadan işləyir.
+
+## Əlaqəli Tədqiqatlar və Məqalələr (Molavi.pro)
+
+- **[TM-Agentic-Forge Nədir? Təhlükəsiz və Provayderdən Asılı Olmayan Agent Ekosistemi Necə Qurulur?](https://molavi.pro/az/notes/tm-agentic-forge-ecosystem)**
+- **[Avtomatlaşdırmadan əvvəl iş proseslərini sadələşdirin](https://molavi.pro/az/notes/simplify-before-you-automate)**

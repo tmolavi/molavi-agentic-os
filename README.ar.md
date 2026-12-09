@@ -289,3 +289,14 @@ molavi-agentic-os install --platform claude-code --agent project-manager
 - **Role**: يحدّد معايير الوكلاء، حوكمة المهارات، تنسيق DAG، بوابات التحقق Foreman، وتكامل OpenSpec SDD (`OpenSpecAdapter`)، ويرتبط بـ `tm-second-brain` لتوفير **الذاكرة المتطورة (Evolving Memory)**.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## نماذج الذكاء الاصطناعي وواجهات API والتكاملات
+
+يتبع هذا المستودع البنية المستقلة عن المزود المحددة في [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md). يمكنك تهيئة OpenAI أو Google Gemini أو Anthropic Claude أو DeepSeek أو Qwen أو Groq أو OpenRouter أو Ollama المحلي عبر متغيرات البيئة، بينما تعمل المزايا الحتمية دون أي مفاتيح مدفوعة.
+
+## أبحاث ومقالات ذات صلة على Molavi.pro
+
+- **[ما هو TM-Agentic-Forge؟ كيف تبني منظومة وكلاء ذكاء اصطناعي آمنة ومستقلة بدون قيود مزوّد واحد](https://molavi.pro/ar/notes/tm-agentic-forge-ecosystem)**
+- **[بسّط إجراءات العمل قبل أتمتتها](https://molavi.pro/ar/notes/simplify-before-you-automate)**

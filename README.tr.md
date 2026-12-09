@@ -285,3 +285,14 @@ Ajanın "görev bitti" beyanını dikkate almaz. Fiziksel dosya yolları, HTTP d
 - **Role**: Ajan standartlarını, beceri yönetişimini, DAG orkestrasyonunu, Foreman doğrulama kapılarını ve OpenSpec SDD entegrasyonunu (`OpenSpecAdapter`) tanımlar; kalıcı **Evrimleşen Bellek (Evolving Memory)** için `tm-second-brain` ile bağlanır.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## Yapay Zeka Modelleri, API'ler ve Entegrasyonlar
+
+Bu depo [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) belgesindeki sağlayıcıdan bağımsız standardı izler. OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, OpenRouter veya yerel Ollama sağlayıcılarını ortam değişkenleriyle yapılandırabilirsiniz; deterministik özellikler ücretli API anahtarı olmadan çalışır.
+
+## İlgili Araştırmalar ve Makaleler (Molavi.pro)
+
+- **[TM-Agentic-Forge Nedir? Sağlayıcıya Bağlı Kalmadan Güvenli Yapay Zeka Ajan Ordusu Kurma Rehberi](https://molavi.pro/tr/notes/tm-agentic-forge-ecosystem)**
+- **[Otomasyondan Önce İş Süreçlerini Sadeleştirin](https://molavi.pro/tr/notes/simplify-before-you-automate)**

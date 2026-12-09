@@ -335,3 +335,14 @@ molavi-agentic-os install --platform claude-code --agent project-manager
 - **Role**: استانداردهای ایجنت، حاکمیت مهارت‌ها، ارکستراسیون DAG، گیت‌های راستی‌آزمایی Foreman و یکپارچه‌سازی OpenSpec SDD (`OpenSpecAdapter`) را تعریف می‌کند و برای **حافظه تکامل‌یابنده (Evolving Memory)** به `tm-second-brain` متصل می‌شود.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## مدل‌های هوش مصنوعی، APIها و یکپارچه‌سازی‌ها
+
+این مخزن از معماری مستقل از ارائه‌دهنده در سند [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) پیروی می‌کند. می‌توانید ارائه‌دهندگان OpenAI، Google Gemini، Anthropic Claude، DeepSeek، Qwen، Groq، OpenRouter یا Ollama محلی را از طریق متغیرهای محیطی تنظیم کنید و قابلیت‌های قطعی بدون کلید پولی اجرا می‌شوند.
+
+## پژوهش‌ها و مقالات مرتبط در Molavi.pro
+
+- **[TM-Agentic-Forge چیست؟ ساخت ایجنت‌های امن و مستقل](https://molavi.pro/fa/notes/tm-agentic-forge-ecosystem)**
+- **[پیش از اتوماسیون، فرایندهای کسب‌وکار را ساده کنید](https://molavi.pro/fa/notes/simplify-before-you-automate)**
